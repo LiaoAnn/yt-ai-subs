@@ -1,6 +1,6 @@
 // Browser glue for the AI caption track in YouTube's caption (CC) menu (MAIN world).
 // The logic is in caption-track.ts; the how and the fragile parts are described in
-// .claude/skills/debug-caption-track/SKILL.md.
+// .agents/skills/debug-caption-track/SKILL.md.
 
 import type { Json3, Json3Event } from "@/shared/captions";
 import { LOG_PREFIX } from "@/shared/log";

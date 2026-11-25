@@ -1,6 +1,6 @@
 // Pure logic behind the AI caption track in YouTube's caption (CC) menu. The browser glue
 // that applies it lives in caption-hooks.ts; how it works and how it breaks is in
-// .claude/skills/debug-caption-track/SKILL.md.
+// .agents/skills/debug-caption-track/SKILL.md.
 //
 // 1. Every player response gets one more entry in
 //    captions.playerCaptionsTracklistRenderer.captionTracks, whose baseUrl carries

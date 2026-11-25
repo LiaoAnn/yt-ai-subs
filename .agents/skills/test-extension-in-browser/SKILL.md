@@ -167,7 +167,7 @@ Collect on the VM host with the two scripts next to this file (Python, agent-bro
 ```bash
 cp -r <path>/dist <scratchpad>/ext    # a copy: a rebuild must not change the extension mid-run
 export QA_EXTENSION=<scratchpad>/ext QA_AD_SKIP=<path>/test/ad-skip
-D=<path>/.claude/skills/test-extension-in-browser
+D=<path>/.agents/skills/test-extension-in-browser
 python3 -I $D/eval-collect.py dry <session> <path>/.qa <id>...       # creator + automatic tracks, dry run 0–480 s at 2×
 python3 -I $D/eval-collect.py gt <session> <path>/.qa <id>...        # tracks only; a failed fetch (error or empty track) is fetched again
 python3 -I $D/eval-plan.py <path>/.qa <ids-file> <ids-to-translate> > <scratchpad>/plan.json
@@ -237,7 +237,7 @@ Two captures of the same window made at different times differ in their prompt, 
 ```bash
 cp -r <path>/dist <scratchpad>/ext
 export QA_EXTENSION=<scratchpad>/ext QA_AD_SKIP=<path>/test/ad-skip
-D=<path>/.claude/skills/test-extension-in-browser
+D=<path>/.agents/skills/test-extension-in-browser
 python3 -I $D/chunk-replay.py record <session> <path>/.qa <scratchpad>/replay <id>...   # no Groq call
 python3 -I $D/chunk-replay.py cut <path>/.qa <scratchpad>/replay <id>...
 python3 -I $D/chunk-replay.py send <session> <jobs.json> <results.jsonl> <max requests> <max audio s>   # Groq: the brief's OK

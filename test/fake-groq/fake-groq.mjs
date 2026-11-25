@@ -1,7 +1,7 @@
 // Test only, not part of yt-ai-subs: answers the extension's Groq requests with fake
 // replies, so the real background code (rate limiter, quota levels, pause, scheduling)
 // runs in agent-browser without calling Groq. How to use it: the "Quota levels without
-// Groq" section of .claude/skills/test-extension-in-browser/SKILL.md.
+// Groq" section of .agents/skills/test-extension-in-browser/SKILL.md.
 //
 //   node test/fake-groq/fake-groq.mjs <browser CDP ws url> <control.json> <log.jsonl> [<body dir>]
 //
